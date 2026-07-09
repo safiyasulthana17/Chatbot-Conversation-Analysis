@@ -136,26 +136,6 @@ Chatbot Conversation_Analysis.ipynb
 
 ---
 
-## 📸 Sample Output
-
-Add screenshots of:
-
-* Dataset overview
-* Statistical summaries
-* Visualizations
-* Charts and graphs
-
-Example:
-
-```text
-assets/
-├── dashboard.png
-├── distribution_chart.png
-└── analysis_output.png
-```
-
----
-
 ## 👥 Team Project
 
 This project was developed as part of an internship team assignment to strengthen skills in:
